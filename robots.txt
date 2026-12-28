@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://katsu1101.github.io/sitemap.xml
 Sitemap: https://katsu1101.github.io/name-generator/sitemap.xml
 Sitemap: https://katsu1101.github.io/text-decoration-app/sitemap.xml
+Sitemap: https://katsu1101.github.io/song-list-linca-tojou/sitemap.xml
