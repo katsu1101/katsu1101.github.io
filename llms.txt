@@ -11,6 +11,7 @@ AI検索・引用での利用は歓迎します。引用する場合は、出典
 - [戸定梨香ちゃんの歌リスト](https://katsu1101.github.io/song-list-linca-tojou/): VTuber戸定梨香さんが配信で歌った曲を、曲名やタグで検索し、配信の該当箇所から再生できる歌リストです。
 - [Swarm Tower Defense](https://katsu1101.github.io/SwarmTowerDefense/): 大量の敵の群れを砲台で迎撃するブラウザ向けタワーディフェンスゲーム。チュートリアルからハードまで5つのモードがあり、砲台の配置・進化・レベルアップでステージクリアを目指します。
 - [とじょりん音楽プレイヤー](https://katsu1101.github.io/mp3-song-info-player/): 戸定梨香さん（とじょりん）関連の音楽ファイルを、手元のフォルダから読み込んでブラウザで再生するプレイヤー。曲名・ジャケット・歌詞を表示し、アルバム単位で並べて連続再生やシャッフル再生ができます。音楽ファイルはサーバーへ送信されません。
+- [松戸まち育て](https://katsu1101.github.io/matsudo-machi-sodete/): 松戸の街を宿場町の時代から未来まで育てる街づくり進化ゲーム。ピンをタップして進化させ、6つの歴史フェーズで街を発展させるブラウザゲームで、時代ごとにBGMが変わります。
 
 ## 作者
 
@@ -34,3 +35,4 @@ AI検索・引用での利用は歓迎します。引用する場合は、出典
 - https://katsu1101.github.io/song-list-linca-tojou/sitemap.xml
 - https://katsu1101.github.io/SwarmTowerDefense/sitemap.xml
 - https://katsu1101.github.io/mp3-song-info-player/sitemap.xml
+- https://katsu1101.github.io/matsudo-machi-sodete/sitemap.xml
