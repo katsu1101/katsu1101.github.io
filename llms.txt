@@ -9,6 +9,7 @@ AI検索・引用での利用は歓迎します。引用する場合は、出典
 - [世界人名ジェネレーター](https://katsu1101.github.io/name-generator/): 地域・時代・階層・性別を指定して、創作向けの人名と幼名を生成する無料Webツール。日本をはじめ世界15の国・地域に対応し、生成名は現地文字表記とカタカナ読みを表示します。小説やゲームのキャラクターづくりに使えます。
 - [デコ文字メーカー](https://katsu1101.github.io/text-decoration-app/): 文章を飾り文字や枠付きテキストに変換する無料Webツール。枠デコ・英字デコ・盛り文字などのモードがあり、SNS投稿用の装飾テキストを作れます。
 - [戸定梨香ちゃんの歌リスト](https://katsu1101.github.io/song-list-linca-tojou/): VTuber戸定梨香さんが配信で歌った曲を、曲名やタグで検索し、配信の該当箇所から再生できる歌リストです。
+- [Swarm Tower Defense](https://katsu1101.github.io/SwarmTowerDefense/): 大量の敵の群れを砲台で迎撃するブラウザ向けタワーディフェンスゲーム。チュートリアルからハードまで5つのモードがあり、砲台の配置・進化・レベルアップでステージクリアを目指します。
 
 ## 作者
 
@@ -30,3 +31,4 @@ AI検索・引用での利用は歓迎します。引用する場合は、出典
 - https://katsu1101.github.io/name-generator/sitemap.xml
 - https://katsu1101.github.io/text-decoration-app/sitemap.xml
 - https://katsu1101.github.io/song-list-linca-tojou/sitemap.xml
+- https://katsu1101.github.io/SwarmTowerDefense/sitemap.xml
