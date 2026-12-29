@@ -20,20 +20,6 @@
   <meta name="twitter:title" content="かつき（katsu1101）">
   <meta name="twitter:description" content="プログラマー／システムエンジニア、小説家（過去）。作ったWebツールやサイトを紹介しています。">
   <meta name="twitter:image" content="https://katsu1101.github.io/me.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "かつき",
-    "alternateName": "katsu1101",
-    "url": "https://katsu1101.github.io/",
-    "jobTitle": "プログラマー／システムエンジニア",
-    "sameAs": [
-      "https://github.com/katsu1101",
-      "https://x.com/katsu1101"
-    ]
-  }
-  </script>
   <style>
     :root {
       color-scheme: light;
@@ -222,6 +208,86 @@
       .links a:hover, .work:hover { transform: none; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://katsu1101.github.io/#person",
+        "name": "かつき",
+        "alternateName": "katsu1101",
+        "url": "https://katsu1101.github.io/",
+        "image": "https://katsu1101.github.io/me.png",
+        "jobTitle": "プログラマー／システムエンジニア",
+        "description": "東京在住のプログラマーです。Webツールや小さなWebアプリを作っています。歴史、宇宙、SF、物語の世界にも興味があります。",
+        "sameAs": [
+          "https://github.com/katsu1101",
+          "https://x.com/katsu1101"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://katsu1101.github.io/#website",
+        "name": "かつき (katsu1101)",
+        "url": "https://katsu1101.github.io/",
+        "inLanguage": "ja",
+        "author": { "@id": "https://katsu1101.github.io/#person" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "作ったもの",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebApplication",
+              "name": "世界人名ジェネレーター",
+              "url": "https://katsu1101.github.io/name-generator/",
+              "description": "地域・時代・階層・性別を指定して、創作向けの人名と幼名を生成する無料Webツール。日本をはじめ世界15の国・地域に対応します。",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Web",
+              "inLanguage": "ja",
+              "author": { "@id": "https://katsu1101.github.io/#person" },
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "WebApplication",
+              "name": "デコ文字メーカー",
+              "url": "https://katsu1101.github.io/text-decoration-app/",
+              "description": "文章を飾り文字や枠付きテキストに変換する無料Webツール。SNS投稿用の装飾テキストを作れます。",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Web",
+              "inLanguage": "ja",
+              "author": { "@id": "https://katsu1101.github.io/#person" },
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebApplication",
+              "name": "戸定梨香ちゃんの歌リスト",
+              "url": "https://katsu1101.github.io/song-list-linca-tojou/",
+              "description": "VTuber戸定梨香さんが配信で歌った曲を、曲名やタグで検索し、配信の該当箇所から再生できる歌リストです。",
+              "applicationCategory": "EntertainmentApplication",
+              "operatingSystem": "Web",
+              "inLanguage": "ja",
+              "author": { "@id": "https://katsu1101.github.io/#person" },
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <main class="wrap">
