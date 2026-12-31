@@ -45,3 +45,4 @@ Sitemap: https://katsu1101.github.io/song-list-linca-tojou/sitemap.xml
 Sitemap: https://katsu1101.github.io/SwarmTowerDefense/sitemap.xml
 Sitemap: https://katsu1101.github.io/mp3-song-info-player/sitemap.xml
 Sitemap: https://katsu1101.github.io/matsudo-machi-sodete/sitemap.xml
+Sitemap: https://katsu1101.github.io/matsudo-heian-game/sitemap.xml
